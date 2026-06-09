@@ -1,0 +1,231 @@
+﻿<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>聯絡詢價 | 薪鼎包裝</title>
+  <meta name="description" content="聯絡薪鼎包裝詢價，提供產品尺寸、數量與用途，我們協助評估適合的包裝方案。可透過LINE、電話或填寫表單詢價。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .contact-hero {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 60px 0 48px;
+    }
+    .contact-hero h1 { font-size: 2rem; font-weight: 800; margin-bottom: 8px; }
+    .contact-hero p { color: rgba(255,255,255,0.8); font-size: 1rem; }
+    .quick-contact-cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    .qc-card {
+      background: #fff;
+      border-radius: var(--radius);
+      padding: 24px 16px;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: all 0.2s;
+    }
+    .qc-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+    .qc-card .qc-icon { font-size: 2.2rem; margin-bottom: 10px; }
+    .qc-card h4 { font-size: 0.8rem; color: var(--text-light); margin-bottom: 4px; }
+    .qc-card .qc-val { font-size: 0.95rem; font-weight: 700; color: var(--primary); }
+    .qc-card .qc-val a { color: var(--primary); }
+    .qc-card.line-card .qc-val { color: var(--line-green); }
+    .qc-card.line-card { border-top: 3px solid var(--line-green); }
+    .form-section {
+      background: var(--bg-light);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+    }
+    @media (max-width: 768px) {
+      .quick-contact-cards { grid-template-columns: repeat(2, 1fr); }
+      .form-section { padding: 20px; }
+    }
+    @media (max-width: 480px) {
+      .quick-contact-cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-logo">薪鼎<span>包裝</span></a>
+    <ul class="navbar-menu">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="products.html">產品服務</a></li>
+      <li><a href="process.html">客製化流程</a></li>
+      <li><a href="cases.html">案例展示</a></li>
+      <li><a href="faq.html">包裝知識</a></li>
+      <li><a href="about.html">關於我們</a></li>
+      <li><a href="contact.html">聯絡詢價</a></li>
+    </ul>
+    <div class="navbar-cta">
+      <a href="tel:0212345678" class="btn-phone">📞 02-1234-5678</a>
+      <a href="contact.html" class="btn-line">LINE 詢價</a>
+    </div>
+    <button class="hamburger" aria-label="開啟選單"><span></span><span></span><span></span></button>
+  </div>
+  <div class="mobile-menu">
+    <a href="index.html">首頁</a><a href="products.html">產品服務</a><a href="process.html">客製化流程</a>
+    <a href="cases.html">案例展示</a><a href="faq.html">包裝知識</a><a href="about.html">關於我們</a><a href="contact.html">聯絡詢價</a>
+    <div class="mobile-cta"><a href="contact.html" class="btn-line" style="padding:8px 14px;border-radius:6px;font-weight:600;font-size:0.85rem;">LINE 詢價</a></div>
+  </div>
+</nav>
+
+<section class="contact-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">首頁</a><span>›</span>聯絡詢價</div>
+    <h1>聯絡詢價</h1>
+    <p>提供產品尺寸、數量與用途，我們協助評估適合的包裝方案</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- 快速聯絡方式 -->
+    <h2 class="section-title">快速聯絡我們</h2>
+    <p class="section-subtitle">選擇你習慣的方式，直接與我們的業務聯繫</p>
+    <div class="quick-contact-cards">
+      <div class="qc-card line-card">
+        <div class="qc-icon">💬</div>
+        <h4>LINE 詢價（最快）</h4>
+        <div class="qc-val"><a href="https://line.me/ti/p/~@xinding" target="_blank" rel="noopener">@xinding</a></div>
+      </div>
+      <div class="qc-card">
+        <div class="qc-icon">📞</div>
+        <h4>電話詢價</h4>
+        <div class="qc-val"><a href="tel:0212345678">02-1234-5678</a></div>
+      </div>
+      <div class="qc-card">
+        <div class="qc-icon">📧</div>
+        <h4>Email</h4>
+        <div class="qc-val"><a href="mailto:info@xinding.com.tw" style="font-size:0.85rem;">info@xinding.com.tw</a></div>
+      </div>
+      <div class="qc-card">
+        <div class="qc-icon">⏰</div>
+        <h4>營業時間</h4>
+        <div class="qc-val" style="font-size:0.85rem;">週一至週五<br>09:00–18:00</div>
+      </div>
+    </div>
+
+    <!-- 表單 -->
+    <div class="grid-2" style="gap:40px;align-items:start;">
+      <div>
+        <h2 class="section-title" style="font-size:1.4rem;">填寫詢價表單</h2>
+        <p style="color:var(--text-mid);margin-bottom:24px;font-size:0.95rem;">填寫後我們會在 1 個工作天內與您聯繫。若希望更快獲得回覆，建議直接 LINE 詢問。</p>
+
+        <div class="form-section">
+          <form id="inquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="company">公司 / 店名<span class="req">*</span></label>
+                <input type="text" class="form-control" id="company" name="company" placeholder="請輸入公司或店名" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="contact">聯絡人<span class="req">*</span></label>
+                <input type="text" class="form-control" id="contact" name="contact" placeholder="請輸入您的姓名" required>
+              </div>
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="phone">電話<span class="req">*</span></label>
+                <input type="tel" class="form-control" id="phone" name="phone" placeholder="09XX-XXX-XXX" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="email">Email</label>
+                <input type="email" class="form-control" id="email" name="email" placeholder="example@email.com">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="line_id">LINE ID</label>
+              <input type="text" class="form-control" id="line_id" name="line_id" placeholder="@您的LINE ID">
+            </div>
+            <div class="form-group">
+              <label class="form-label">包裝類型需求</label>
+              <div class="form-checkbox-group">
+                <label><input type="checkbox" name="pkg_type" value="plastic">塑膠盒</label>
+                <label><input type="checkbox" name="pkg_type" value="paper">紙盒</label>
+                <label><input type="checkbox" name="pkg_type" value="blister">泡殼</label>
+                <label><input type="checkbox" name="pkg_type" value="transparent">透明盒</label>
+                <label><input type="checkbox" name="pkg_type" value="unsure">不確定，需協助建議</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="purpose">產品用途說明</label>
+              <textarea class="form-control" id="purpose" name="purpose" placeholder="例如：蛋糕店展示用、外帶食品包裝、伴手禮禮盒等..." style="min-height:80px;"></textarea>
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="size">產品尺寸（長 × 寬 × 高）</label>
+                <input type="text" class="form-control" id="size" name="size" placeholder="例如：20 × 10 × 8 cm">
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="quantity">預計數量</label>
+                <input type="text" class="form-control" id="quantity" name="quantity" placeholder="例如：1000 個 / 月">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label">是否已有設計稿</label>
+              <div class="form-radio-group">
+                <label><input type="radio" name="has_design" value="yes"> 已有設計稿</label>
+                <label><input type="radio" name="has_design" value="no"> 尚無設計稿</label>
+                <label><input type="radio" name="has_design" value="preparing"> 設計中</label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="notes">備註需求</label>
+              <textarea class="form-control" id="notes" name="notes" placeholder="其他需要說明的事項，例如：交期需求、特殊材質要求、參考樣品說明等..."></textarea>
+            </div>
+            <button type="submit" class="form-submit">送出詢價</button>
+          </form>
+          <div class="form-success" id="form-success">
+            <div style="font-size:2rem;margin-bottom:8px;">✅</div>
+            <h3 style="margin-bottom:8px;">詢價表單已送出！</h3>
+            <p>感謝您的詢價，我們會在 1 個工作天內與您聯繫。<br>如需更快回覆，歡迎直接傳 LINE 給我們。</p>
+            <a href="#" style="color:var(--line-green);font-weight:700;display:block;margin-top:12px;">💬 LINE: @xinding</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="section-title" style="font-size:1.4rem;">詢價提醒</h2>
+        <div class="info-box" style="margin-bottom:20px;">
+          💡 若不確定材質、尺寸或盒型，也可以先提供產品照片與大約需求，我們會協助初步判斷。
+        </div>
+        <div style="background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);margin-bottom:20px;">
+          <h3 style="font-size:0.95rem;color:var(--primary);font-weight:700;margin-bottom:12px;">📋 提供這些資料可以更快報價</h3>
+          <ul class="checklist">
+            <li>產品照片（實物照或參考圖）</li>
+            <li>產品長寬高尺寸</li>
+            <li>預計月用量或一次訂購數量</li>
+            <li>包裝用途說明</li>
+            <li>是否有設計稿或參考樣品</li>
+          </ul>
+        </div>
+        <div style="background:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);">
+          <h3 style="font-size:0.95rem;color:var(--primary);font-weight:700;margin-bottom:12px;">📍 公司地址</h3>
+          <p style="font-size:0.9rem;color:var(--text-mid);line-height:1.8;">台灣，包裝工廠地址<br>（歡迎預約參觀工廠）</p>
+          <div class="img-placeholder" style="height:180px;margin-top:12px;border-radius:6px;" role="img" aria-label="地圖佔位">地圖（Google Maps 嵌入）</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand"><h3>薪鼎<span>包裝</span></h3><p>台灣在地包裝供應商，提供塑膠泡殼、透明食品盒、紙盒與客製化包裝服務。</p></div>
+    <div class="footer-links"><h4>快速連結</h4><ul><li><a href="products.html">產品服務</a></li><li><a href="plastic.html">塑膠包裝</a></li><li><a href="paperbox.html">紙盒包裝</a></li><li><a href="process.html">客製化流程</a></li><li><a href="cases.html">案例展示</a></li><li><a href="contact.html">聯絡詢價</a></li></ul></div>
+    <div class="footer-contact"><h4>聯絡資訊</h4><p>📞 02-1234-5678</p><p>💬 LINE: @xinding</p><p>⏰ 週一至週五 09:00–18:00</p></div>
+  </div>
+  <div class="footer-bottom"><p>© 2024 薪鼎包裝 All Rights Reserved.</p></div>
+</footer>
+<script src="js/main.js"></script>
+</body>
+</html>
